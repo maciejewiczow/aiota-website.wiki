@@ -3,7 +3,7 @@ Deploymenty używają VPN AGH do wrzucania na serwer plików zbudowanej strony. 
 
 ### Aktualizacja
 1. Wejdź na stronę [panelu AGH](https://panel.agh.edu.pl/) i zaloguj się na konto koła (hasło jak do konta pocztowego)<br/>
-![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/c3058ee0-16fc-4dc3-ba15-0fc9c637e58c)
+![image](https://github.com/user-attachments/assets/60bf345b-f90a-4c1c-bc64-8483fdb0ac69)
 1. Przejdź do sekcji `VPN AGH` i kliknij `Pobierz konfigurację VPN na rok akademicki x/y`<br/>
 ![image](https://github.com/AGH-Drone-Engineering/website/assets/37718435/97275204-3481-4280-8006-8cdbf0cf9c5b)
 1. Otwórz pobrany plik w dowolnym edytorze tekstowym
